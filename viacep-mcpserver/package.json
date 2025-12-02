@@ -15,7 +15,7 @@
   "description": "MCP server that provides address information using the Viacep API",
   "dependencies": {
     "@modelcontextprotocol/sdk": "latest",
-    "express": "^4.18.2",
+    "express": "^4.22.1",
     "zod": "^3.21.4"
   }
 }
